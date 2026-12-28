@@ -26,6 +26,8 @@
 - bulk upload এর schema (অসম্পূর্ণ)
 - categoryController
 
-## স্যারের কোড থেকে যে ২টা বদল (নিরাপত্তার জন্য)
-- JWT এর গোপন লেখা সব জায়গায় `process.env.JWT_SECRET` (স্যার কোডে আলাদা আলাদা লেখা দিয়েছিলেন)
-- mail এর user/pass `.env` থেকে
+PORT=5000
+MONGODB_URL ="mongodb+srv://abusayeed:abusayeed@cluster0.o1cnjgd.mongodb.net/todoServer"
+JWT_SECRET="abcd"
+MAIL_USER="abusayeedwebdev@gmail.com"
+MAIL_PASS="jffn feof hohx sjjn"
